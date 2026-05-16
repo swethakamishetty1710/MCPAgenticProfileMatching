@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_7
+
+Experience: 11 years
+
+Skills:
+Java, Spring Boot, AWS, Kubernetes, Microservices, Docker
+
+Leadership:
+Managed sprint planning activities.
+
+Architecture:
+Improved system scalability and performance.
+
+Projects:
+1. Cloud migration project
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+MCA
+
+Expected Recommendation:
+Strong Hire

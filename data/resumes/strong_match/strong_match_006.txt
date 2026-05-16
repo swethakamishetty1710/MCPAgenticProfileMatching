@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_6
+
+Experience: 10 years
+
+Skills:
+Python, LangChain, LangGraph, RAG, OpenAI
+
+Leadership:
+Collaborated with cross-functional teams.
+
+Architecture:
+Improved system scalability and performance.
+
+Projects:
+1. Cloud migration project
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Information Technology
+
+Expected Recommendation:
+Strong Hire

@@ -1,0 +1,23 @@
+Name: John Doe
+
+Experience: 8 years
+
+Skills:
+Java, Spring Boot, Microservices, AWS, Kubernetes, Docker, React
+
+Leadership:
+Led team of 10 engineers.
+
+Architecture:
+Designed scalable microservices platform handling 5M users.
+
+Projects:
+1. E-commerce migration to AWS
+2. Distributed payment system
+3. Kubernetes deployment automation
+
+Certifications:
+AWS Certified Solutions Architect
+
+Education:
+B.Tech Computer Science

@@ -1,0 +1,28 @@
+Name: Candidate_weak_match_14
+
+Experience: 3 years
+
+Skills:
+HTML, CSS
+
+Leadership:
+No leadership experience.
+
+Architecture:
+Limited architecture exposure.
+
+Projects:
+1. Analytics dashboard
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+MCA
+
+Expected Recommendation:
+No Hire

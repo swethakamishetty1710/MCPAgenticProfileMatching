@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_15
+
+Experience: 6 years
+
+Skills:
+React, TypeScript, AWS, Node.js, Redux
+
+Leadership:
+Mentored junior developers.
+
+Architecture:
+Implemented cloud-native deployment pipelines.
+
+Projects:
+1. Inventory management system
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Information Technology
+
+Expected Recommendation:
+Strong Hire

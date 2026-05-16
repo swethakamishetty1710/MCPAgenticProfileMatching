@@ -1,0 +1,15 @@
+Role: React Frontend Lead
+
+Requirements:
+- React
+- TypeScript
+- Redux
+- 4+ years experience
+
+Nice to Have:
+- AWS
+- Team leadership
+
+Responsibilities:
+- Lead frontend architecture
+- Mentor developers

@@ -1,0 +1,28 @@
+Name: Candidate_weak_match_17
+
+Experience: 1 years
+
+Skills:
+JavaScript
+
+Leadership:
+No leadership experience.
+
+Architecture:
+Limited architecture exposure.
+
+Projects:
+1. E-commerce platform
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+BCA
+
+Expected Recommendation:
+No Hire

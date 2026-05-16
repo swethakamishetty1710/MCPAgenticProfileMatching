@@ -1,0 +1,28 @@
+Name: Candidate_medium_match_18
+
+Experience: 5 years
+
+Skills:
+React, JavaScript, Node.js
+
+Leadership:
+Mentored interns and junior developers.
+
+Architecture:
+Worked on backend APIs and deployments.
+
+Projects:
+1. Customer onboarding portal
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+MCA
+
+Expected Recommendation:
+Hire

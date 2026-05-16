@@ -1,0 +1,28 @@
+Name: Candidate_medium_match_5
+
+Experience: 6 years
+
+Skills:
+Python, Flask, MongoDB
+
+Leadership:
+Mentored interns and junior developers.
+
+Architecture:
+Worked on backend APIs and deployments.
+
+Projects:
+1. Analytics dashboard
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+BCA
+
+Expected Recommendation:
+Hire

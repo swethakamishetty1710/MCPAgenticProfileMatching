@@ -1,0 +1,15 @@
+Role: Full Stack Engineer
+
+Requirements:
+- React
+- Node.js
+- Java
+- AWS
+
+Nice to Have:
+- Microservices
+- Architecture experience
+
+Responsibilities:
+- Build end-to-end enterprise applications
+- Collaborate with frontend and backend teams

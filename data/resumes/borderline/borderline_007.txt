@@ -1,0 +1,28 @@
+Name: Candidate_borderline_7
+
+Experience: 2 years
+
+Skills:
+React, CSS
+
+Leadership:
+Limited leadership exposure.
+
+Architecture:
+Basic backend development experience.
+
+Projects:
+1. Customer onboarding portal
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Information Technology
+
+Expected Recommendation:
+Borderline

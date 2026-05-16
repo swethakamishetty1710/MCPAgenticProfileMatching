@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_9
+
+Experience: 10 years
+
+Skills:
+Python, LangChain, LangGraph, RAG, OpenAI
+
+Leadership:
+Mentored junior developers.
+
+Architecture:
+Worked on distributed backend systems.
+
+Projects:
+1. Inventory management system
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+M.Tech Artificial Intelligence
+
+Expected Recommendation:
+Strong Hire

@@ -1,0 +1,16 @@
+Role: Senior Java Backend Engineer
+
+Requirements:
+- 5+ years Java
+- Spring Boot
+- Microservices
+- AWS
+- Kubernetes
+
+Nice to Have:
+- Leadership
+- Architecture experience
+
+Responsibilities:
+- Design scalable backend systems
+- Lead engineering initiatives

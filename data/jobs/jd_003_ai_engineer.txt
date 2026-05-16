@@ -1,0 +1,16 @@
+Role: AI Engineer
+
+Requirements:
+- Python
+- LangChain
+- LangGraph
+- RAG
+- Vector databases
+
+Nice to Have:
+- Multi-agent systems
+- Azure OpenAI
+
+Responsibilities:
+- Build AI workflows
+- Create enterprise AI systems

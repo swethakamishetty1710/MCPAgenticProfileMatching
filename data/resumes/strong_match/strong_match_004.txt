@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_4
+
+Experience: 9 years
+
+Skills:
+React, TypeScript, AWS, Node.js, Redux
+
+Leadership:
+Led team of 5 engineers.
+
+Architecture:
+Designed scalable microservices architecture.
+
+Projects:
+1. Inventory management system
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+M.Tech Artificial Intelligence
+
+Expected Recommendation:
+Strong Hire

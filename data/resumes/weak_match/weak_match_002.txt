@@ -1,0 +1,28 @@
+Name: Candidate_weak_match_2
+
+Experience: 3 years
+
+Skills:
+HTML, CSS
+
+Leadership:
+No leadership experience.
+
+Architecture:
+Limited architecture exposure.
+
+Projects:
+1. AI chatbot assistant
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+BCA
+
+Expected Recommendation:
+No Hire

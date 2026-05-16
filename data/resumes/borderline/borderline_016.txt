@@ -1,0 +1,28 @@
+Name: Candidate_borderline_16
+
+Experience: 4 years
+
+Skills:
+Java, SQL
+
+Leadership:
+Limited leadership exposure.
+
+Architecture:
+Basic backend development experience.
+
+Projects:
+1. Inventory management system
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Information Technology
+
+Expected Recommendation:
+Borderline

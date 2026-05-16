@@ -1,0 +1,16 @@
+Role: Data Engineer
+
+Requirements:
+- Python
+- Spark
+- Kafka
+- SQL
+- AWS Glue
+
+Nice to Have:
+- Data Lake experience
+- Snowflake
+
+Responsibilities:
+- Build scalable ETL pipelines
+- Design data processing workflows

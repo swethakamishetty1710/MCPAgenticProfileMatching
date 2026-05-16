@@ -1,0 +1,16 @@
+Role: DevOps Engineer
+
+Requirements:
+- AWS
+- Kubernetes
+- Terraform
+- Docker
+- Jenkins
+
+Nice to Have:
+- Multi-region deployments
+- Leadership experience
+
+Responsibilities:
+- Build scalable DevOps pipelines
+- Automate cloud infrastructure

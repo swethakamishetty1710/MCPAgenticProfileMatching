@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_16
+
+Experience: 9 years
+
+Skills:
+Python, LangChain, LangGraph, RAG, OpenAI
+
+Leadership:
+Led team of 5 engineers.
+
+Architecture:
+Improved system scalability and performance.
+
+Projects:
+1. AI chatbot assistant
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+M.Tech Artificial Intelligence
+
+Expected Recommendation:
+Strong Hire

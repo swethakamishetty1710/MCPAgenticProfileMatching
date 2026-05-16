@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_19
+
+Experience: 12 years
+
+Skills:
+Java, Spring Boot, AWS, Kubernetes, Microservices, Docker
+
+Leadership:
+Collaborated with cross-functional teams.
+
+Architecture:
+Improved system scalability and performance.
+
+Projects:
+1. Analytics dashboard
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+BCA
+
+Expected Recommendation:
+Strong Hire

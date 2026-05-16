@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_20
+
+Experience: 12 years
+
+Skills:
+Python, LangChain, LangGraph, RAG, OpenAI
+
+Leadership:
+Collaborated with cross-functional teams.
+
+Architecture:
+Implemented cloud-native deployment pipelines.
+
+Projects:
+1. Inventory management system
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+MCA
+
+Expected Recommendation:
+Strong Hire

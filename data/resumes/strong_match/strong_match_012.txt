@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_12
+
+Experience: 11 years
+
+Skills:
+Python, LangChain, LangGraph, RAG, OpenAI
+
+Leadership:
+Collaborated with cross-functional teams.
+
+Architecture:
+Designed scalable microservices architecture.
+
+Projects:
+1. E-commerce platform
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Information Technology
+
+Expected Recommendation:
+Strong Hire

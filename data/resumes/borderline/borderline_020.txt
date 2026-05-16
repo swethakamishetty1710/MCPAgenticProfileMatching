@@ -1,0 +1,28 @@
+Name: Candidate_borderline_20
+
+Experience: 2 years
+
+Skills:
+React, CSS
+
+Leadership:
+Limited leadership exposure.
+
+Architecture:
+Basic backend development experience.
+
+Projects:
+1. Analytics dashboard
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+M.Tech Artificial Intelligence
+
+Expected Recommendation:
+Borderline

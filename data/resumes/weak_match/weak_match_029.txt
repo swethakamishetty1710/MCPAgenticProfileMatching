@@ -1,0 +1,28 @@
+Name: Candidate_weak_match_29
+
+Experience: 3 years
+
+Skills:
+SQL, Excel
+
+Leadership:
+No leadership experience.
+
+Architecture:
+Limited architecture exposure.
+
+Projects:
+1. E-commerce platform
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Computer Science
+
+Expected Recommendation:
+No Hire

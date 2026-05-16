@@ -1,0 +1,28 @@
+Name: Candidate_strong_match_8
+
+Experience: 11 years
+
+Skills:
+Java, Spring Boot, AWS, Kubernetes, Microservices, Docker
+
+Leadership:
+Mentored junior developers.
+
+Architecture:
+Improved system scalability and performance.
+
+Projects:
+1. Customer onboarding portal
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Information Technology
+
+Expected Recommendation:
+Strong Hire

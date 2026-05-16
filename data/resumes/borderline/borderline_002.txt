@@ -1,0 +1,28 @@
+Name: Candidate_borderline_2
+
+Experience: 2 years
+
+Skills:
+Python, Pandas
+
+Leadership:
+Limited leadership exposure.
+
+Architecture:
+Basic backend development experience.
+
+Projects:
+1. E-commerce platform
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+MCA
+
+Expected Recommendation:
+Borderline

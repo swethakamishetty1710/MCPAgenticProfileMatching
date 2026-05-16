@@ -1,0 +1,16 @@
+Name: Jane Smith
+
+Experience: 5 years
+
+Skills:
+Java, Spring Boot, SQL, React
+
+Leadership:
+Mentored junior developers.
+
+Projects:
+1. Inventory management system
+2. Banking dashboard
+
+Education:
+B.Tech Information Technology

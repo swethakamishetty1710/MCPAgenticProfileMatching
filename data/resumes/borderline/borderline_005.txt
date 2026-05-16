@@ -1,0 +1,28 @@
+Name: Candidate_borderline_5
+
+Experience: 3 years
+
+Skills:
+Python, Pandas
+
+Leadership:
+Limited leadership exposure.
+
+Architecture:
+Basic backend development experience.
+
+Projects:
+1. AI chatbot assistant
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+B.Tech Information Technology
+
+Expected Recommendation:
+Borderline

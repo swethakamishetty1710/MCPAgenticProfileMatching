@@ -1,0 +1,16 @@
+Role: Cloud Architect
+
+Requirements:
+- AWS
+- Azure
+- Kubernetes
+- Terraform
+- Solution Architecture
+
+Nice to Have:
+- Multi-cloud exposure
+- FinOps knowledge
+
+Responsibilities:
+- Design cloud-native solutions
+- Lead cloud transformation initiatives

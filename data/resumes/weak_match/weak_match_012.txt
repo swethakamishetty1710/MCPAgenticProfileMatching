@@ -1,0 +1,28 @@
+Name: Candidate_weak_match_12
+
+Experience: 2 years
+
+Skills:
+JavaScript
+
+Leadership:
+No leadership experience.
+
+Architecture:
+Limited architecture exposure.
+
+Projects:
+1. Cloud migration project
+2. Internal enterprise application
+
+Cloud:
+AWS exposure if applicable.
+
+Certifications:
+Relevant certifications based on experience.
+
+Education:
+BCA
+
+Expected Recommendation:
+No Hire
