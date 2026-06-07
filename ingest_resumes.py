@@ -4,43 +4,83 @@ from langchain_chroma import Chroma
 from langchain_openai import OpenAIEmbeddings
 from langchain_core.documents import Document
 
+from filesystem_mcp_server import server
+from mcp_client import MCPClient
 
-# -----------------------------------------
-# Load Resume Files
-# -----------------------------------------
 
-resume_files = list(
-    Path("data/resumes").rglob("*.txt")
+# =====================================================
+# MCP Client
+# =====================================================
+
+client = MCPClient(server)
+
+
+# =====================================================
+# Load Resumes using MCP
+# =====================================================
+
+print("\nLoading resumes from MCP Server...")
+
+resume_files = client.call(
+    "list_resumes"
 )
 
 documents = []
 
 for file in resume_files:
 
-    content = file.read_text(
-        encoding="utf-8"
-    )
+    try:
 
-    category = file.parent.name
+        # Read resume content through MCP
+        content = client.call(
+            "read_resume",
+            {
+                "file_path": file
+            }
+        )
 
-    metadata = {
-        "candidate_id": file.stem,
-        "name": file.stem,
-        "category": category
-    }
+        # Convert string path to Path object
+        file_path = Path(file)
 
-    doc = Document(
-        page_content=content,
-        metadata=metadata
-    )
+        # Extract metadata
+        category = file_path.parent.name
+        candidate_name = file_path.stem
 
-    documents.append(doc)
+        metadata = {
+            "candidate_id": candidate_name,
+            "name": candidate_name,
+            "category": category
+        }
 
-print(f"Loaded {len(documents)} resumes")
+        doc = Document(
+            page_content=content,
+            metadata=metadata
+        )
 
-# -----------------------------------------
-# Create NEW ChromaDB
-# -----------------------------------------
+        documents.append(doc)
+
+        print(
+            f"Loaded Resume: {candidate_name} "
+            f"({category})"
+        )
+
+    except Exception as e:
+
+        print(
+            f"Failed to process {file}: {e}"
+        )
+
+
+print(
+    f"\nTotal Resumes Loaded: {len(documents)}"
+)
+
+
+# =====================================================
+# Create Chroma Vector Database
+# =====================================================
+
+print("\nCreating ChromaDB...")
 
 vectorstore = Chroma.from_documents(
     documents=documents,
@@ -48,4 +88,10 @@ vectorstore = Chroma.from_documents(
     persist_directory="vector_db"
 )
 
-print("ChromaDB created successfully")
+print(
+    "\nChromaDB created successfully."
+)
+
+print(
+    f"Indexed {len(documents)} resumes."
+)

@@ -1,238 +1,81 @@
-# AI Hiring Agent using LangGraph
+# Agentic Profile Matching System with MCP Integration
 
 ## Project Overview
 
-AI Hiring Agent is an intelligent multi-stage recruitment assistant built using LangGraph, LangChain, OpenAI, and ChromaDB.
+This project implements an Agentic AI-powered Resume Matching System using LangGraph, Retrieval-Augmented Generation (RAG), ChromaDB, and the Model Context Protocol (MCP).
 
-The system automates candidate screening using:
-- AI-powered requirement extraction
-- RAG-based semantic resume search
-- Multi-round candidate screening
-- Explainable ranking
-- Conversational refinement
-- Hire/No-Hire recommendations
+The system analyzes job requirements, retrieves matching candidate resumes from a vector database, performs ranking and comparison, generates interview questions, and provides hiring recommendations.
 
-The application allows recruiters to interact naturally with the system using conversational queries like:
-
-- "Find React developers with AWS"
-- "Compare top 3 candidates"
-- "Why did John rank higher than Jane?"
-- "Only show candidates with leadership experience"
-
-The project demonstrates agentic workflows, stateful orchestration, retrieval augmented generation (RAG), and explainable AI hiring pipelines.
+As part of this milestone, the project was refactored to use MCP-based filesystem access instead of direct file system operations, enabling standardized tool interfaces and cleaner architecture.
 
 ---
 
-# Features
+# Learning Objectives Achieved
 
-## Conversational Hiring Assistant
-
-Supports natural language queries:
-- Find candidates by skills
-- Compare candidates
-- Ask ranking explanations
-- Refine requirements dynamically
-
----
-
-## Requirement Extraction
-
-Automatically extracts:
-- Must-have skills
-- Nice-to-have skills
-- Experience requirements
-- Leadership requirements
-- Cloud skills
-- Job roles
+* Understanding Model Context Protocol (MCP)
+* Replacing custom filesystem tools with MCP resources
+* Implementing JSON-RPC 2.0 communication
+* Building a production-style MCP server
+* Integrating LangGraph agents with MCP clients
+* Supporting resource discovery and configuration management
 
 ---
 
-## RAG-Based Resume Search
-
-Uses:
-- OpenAI Embeddings
-- ChromaDB vector database
-- Semantic similarity search
-
-to retrieve the best matching resumes.
-
----
-
-## Multi-Round Screening
-
-### Round 1 Screening
-- Fast filtering from large candidate pool
-- Skill and experience matching
-
-### Round 2 Deep Analysis
-- Leadership evaluation
-- Architecture exposure
-- Cloud expertise
-- Project complexity analysis
-
-### Final Recommendation
-- Strong Hire
-- Hire
-- Borderline
-- No Hire
-
----
-
-## Explainability Engine
-
-Generates:
-- Candidate strengths
-- Skill gaps
-- Improvement suggestions
-- Ranking explanations
-
----
-
-## Candidate Comparison
-
-Supports:
-- Side-by-side comparison
-- Head-to-head analysis
-- Ranking justification
-
----
-
-## Human-in-the-Loop Feedback
-
-Recruiters can:
-- Adjust requirements
-- Refine criteria
-- Re-run rankings dynamically
-
----
-
-# Architecture
-
-## High-Level Workflow
+# System Architecture
 
 ```text
-START
-   ↓
-User Query / JD Input
-   ↓
-Intent Detection
-   ↓
-Requirement Extraction
-   ↓
-RAG Resume Search
-   ↓
-Round 1 Screening
-   ↓
-Top Candidate Selection
-   ↓
-Round 2 Deep Analysis
-   ↓
-Final Ranking
-   ↓
-Explainability Generation
-   ↓
-Candidate Comparison
-   ↓
-Hire / No-Hire Recommendation
-   ↓
-Human Feedback Loop
-   ↓
-END
+                    User Query
+                         |
+                         v
+                matching_agent.py
+                         |
+                         v
+                 LangGraph Workflow
+                         |
+                         v
+                  graph/nodes.py
+                         |
+                         v
+                     MCP Client
+                         |
+                  JSON-RPC Request
+                         |
+                         v
+            filesystem_mcp_server.py
+                         |
+         ---------------------------------
+         |               |               |
+         v               v               v
+    list_resumes   read_resume    batch_process
+         |
+         v
+      data/resumes
+         |
+         v
+     ChromaDB
+         |
+         v
+     Candidate Matching
+         |
+         v
+  Ranking & Recommendations
 ```
-
----
-
-# State Machine Diagram
-
-```text
-                    ┌─────────────────────┐
-                    │        START        │
-                    └─────────┬───────────┘
-                              │
-                              ▼
-               ┌──────────────────────────┐
-               │   User Query / JD Input  │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │     Intent Detection     │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │  Extract Requirements    │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │     RAG Resume Search    │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │    Round 1 Screening     │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │    Round 2 Deep Analysis │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │      Final Ranking       │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │    Explainability Layer  │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │ Hire / No-Hire Decision  │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-               ┌──────────────────────────┐
-               │ Human Feedback Loop      │
-               └─────────┬────────────────┘
-                         │
-                         ▼
-                    ┌─────────┐
-                    │   END   │
-                    └─────────┘
-```
-
----
-
-# Tech Stack
-
-| Component | Technology |
-|---|---|
-| Workflow Orchestration | LangGraph |
-| LLM Framework | LangChain |
-| LLM Model | OpenAI GPT-4o |
-| Vector Database | ChromaDB |
-| Embeddings | OpenAI Embeddings |
-| Frontend UI | Streamlit |
-| Retrieval Method | RAG |
-| Programming Language | Python |
-| Resume Storage | Text Files |
-| Semantic Search | Vector Similarity |
 
 ---
 
 # Project Structure
 
 ```text
-AgenticProfileMatching/
-│
+AgenticProfileMatchingMCP/
+
 ├── app.py
 ├── ingest_resumes.py
-├── requirements.txt
-│
+├── matching_agent.py
+
+├── filesystem_mcp_server.py
+├── mcp_client.py
+├── config.json
+
 ├── data/
 │   ├── resumes/
 │   │   ├── strong_match/
@@ -241,236 +84,349 @@ AgenticProfileMatching/
 │   │   └── borderline/
 │   │
 │   └── jobs/
-│
+│       ├── jd_001_java_backend.txt
+│       └── jd_002_react_lead.txt
+
 ├── graph/
-│   ├── graph_builder.py
+│   ├── workflow.py
 │   ├── state.py
 │   └── nodes.py
-│
+
 ├── tools/
+│   ├── comparison_tool.py
+│   ├── explanation_tool.py
 │   ├── rag_search.py
-│   ├── requirement_extractor.py
-│   ├── compare_candidates.py
 │   ├── interview_questions.py
-│   └── report_generator.py
-│
+│   ├── rerank_tool.py
+│   └── requirement_extractor.py
+
 ├── vector_db/
-│
 └── README.md
 ```
 
 ---
 
-# Setup Instructions
+# MCP Server Implementation
 
-## 1. Clone Repository
+## File
 
-```bash
-git clone <repo_url>
-cd AgenticProfileMatching
+```text
+filesystem_mcp_server.py
+```
+
+## Exposed MCP Resources
+
+### list_resumes()
+
+Returns all available resume files.
+
+### read_resume(file_path)
+
+Returns the content of a selected resume.
+
+### list_jobs()
+
+Returns all available job descriptions.
+
+### read_job_description(file_path)
+
+Returns job description content.
+
+### batch_process()
+
+Processes multiple resume files efficiently.
+
+### watch_directory()
+
+Monitors resume directories for newly added resumes.
+
+### list_resources()
+
+Provides MCP resource discovery.
+
+---
+
+# JSON-RPC 2.0 Implementation
+
+## Request Example
+
+```json
+{
+  "jsonrpc": "2.0",
+  "method": "list_resumes",
+  "params": {},
+  "id": 1
+}
+```
+
+## Response Example
+
+```json
+{
+  "jsonrpc": "2.0",
+  "result": [
+    "resume1.txt",
+    "resume2.txt"
+  ],
+  "id": 1
+}
+```
+
+## Error Example
+
+```json
+{
+  "jsonrpc": "2.0",
+  "error": {
+    "code": -32601,
+    "message": "Method not found"
+  },
+  "id": 1
+}
 ```
 
 ---
 
-## 2. Create Virtual Environment
+# MCP Client Integration
 
-```bash
-python -m venv venv
+## File
+
+```text
+mcp_client.py
 ```
 
-Activate:
+The MCP Client acts as the communication layer between the LangGraph agent and MCP Server.
 
-### Windows
+Example:
 
-```bash
-venv\Scripts\activate
+```python
+client.call(
+    "list_resumes"
+)
 ```
 
 ---
 
-## 3. Install Dependencies
+# Agent Refactoring
 
-```bash
-pip install -r requirements.txt
+## Before MCP
+
+```python
+Path("data/resumes").rglob("*.txt")
+file.read_text()
 ```
+
+## After MCP
+
+```python
+client.call("list_resumes")
+
+client.call(
+    "read_resume",
+    {
+        "file_path": file
+    }
+)
+```
+
+Benefits:
+
+* Cleaner architecture
+* Separation of concerns
+* Standardized interfaces
+* Easier future integrations
 
 ---
 
-## 4. Configure OpenAI API Key
+# Configuration Management
 
-Create `.env`
+## config.json
 
-```env
-OPENAI_API_KEY=your_api_key
+```json
+{
+  "resume_folder": "data/resumes",
+  "job_folder": "data/jobs",
+  "vector_db_folder": "vector_db"
+}
 ```
 
----
-
-## 5. Ingest Resumes into ChromaDB
-
-```bash
-python ingest_resumes.py
-```
-
-Expected Output:
-
-```text
-Loaded 103 resumes
-ChromaDB created successfully
-```
-
----
-
-# Running the Application
-
-```bash
-streamlit run app.py --server.runOnSave false
-```
-
-Application opens in browser:
-
-```text
-http://localhost:8501
-```
-
----
-
-# Example Queries
-
-```text
-Find React developers with AWS
-```
-
-```text
-Find Java developers with Spring Boot
-```
-
-```text
-Compare top 3 candidates
-```
-
-```text
-Why did Candidate A rank higher than Candidate B?
-```
-
-```text
-Only show candidates with leadership experience
-```
+All filesystem paths are managed centrally through configuration.
 
 ---
 
 # Test Scenarios
 
-## Scenario 1 — React Hiring
+## Test Case 1 - Resource Discovery
 
-Input:
-```text
-Find React developers with AWS
+### Request
+
+```python
+client.call(
+    "list_resources"
+)
 ```
 
-Expected:
-- Top React candidates retrieved
-- Ranked by skill match
+### Expected Result
+
+Returns all available MCP resources.
 
 ---
 
-## Scenario 2 — Java Backend Screening
+## Test Case 2 - List Resumes
 
-Input:
-```text
-Find Java developers with Spring Boot and Microservices
+### Request
+
+```python
+client.call(
+    "list_resumes"
+)
 ```
 
-Expected:
-- Backend candidates retrieved
-- Leadership candidates ranked higher
+### Expected Result
+
+Returns available resume files.
 
 ---
 
-## Scenario 3 — AI Engineer Search
+## Test Case 3 - Read Resume
 
-Input:
-```text
-Find AI engineers with LangChain and RAG experience
+### Request
+
+```python
+client.call(
+    "read_resume",
+    {
+        "file_path": path
+    }
+)
 ```
 
-Expected:
-- AI-focused candidates retrieved
-- Deep analysis generated
+### Expected Result
+
+Returns resume content.
 
 ---
 
-## Scenario 4 — Candidate Comparison
+## Test Case 4 - Batch Processing
 
-Input:
-```text
-Compare top 3 candidates
+### Request
+
+```python
+client.call(
+    "batch_process"
+)
 ```
 
-Expected:
-- Side-by-side candidate comparison
-- Strengths and gaps identified
+### Expected Result
+
+Processes all resumes successfully.
 
 ---
 
-## Scenario 5 — Explainability
+## Test Case 5 - Watch Directory
 
-Input:
+### Action
+
+Add a new resume file into:
+
 ```text
-Why did Candidate X rank higher than Candidate Y?
+data/resumes/strong_match/
 ```
 
-Expected:
-- Ranking justification
-- Skill comparison
-- Experience analysis
+### Expected Result
+
+```text
+New Resume Added
+```
 
 ---
 
-# Demo Video
+## Test Case 6 - End-to-End Agent Execution
 
-The demo video covers:
-- Project architecture
-- LangGraph workflow
-- Resume ingestion
-- RAG retrieval
-- Conversational queries
-- Candidate ranking
-- Explainability
-- Human feedback loop
+### Command
 
-Recommended Duration:
-- 5 to 6 minutes
+```bash
+python matching_agent.py
+```
 
----
+### Expected Result
 
-# Future Improvements
-
-- PDF resume parsing
-- LinkedIn profile integration
-- Multi-agent recruiter workflows
-- ATS integration
-- Real-time interview scheduling
-- Bias detection and fairness analysis
-- Advanced candidate scoring models
-- Voice-enabled recruiter assistant
-- Hybrid retrieval (BM25 + Vector Search)
-- Production deployment on cloud
+* Candidate Retrieval
+* Ranking
+* Comparison Report
+* Interview Questions
+* Hiring Recommendations
 
 ---
 
-# Key Highlights
+# Running the Project
 
-- Stateful LangGraph orchestration
-- Multi-stage AI hiring workflow
-- RAG-powered semantic search
-- Explainable AI recommendations
-- Conversational recruiter assistant
-- Human-in-the-loop refinement
-- Production-style architecture
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## Create Vector Database
+
+```bash
+python ingest_resumes.py
+```
+
+## Run MCP Tests
+
+```bash
+python test_mcp.py
+```
+
+## Run Agent
+
+```bash
+python matching_agent.py
+```
 
 ---
 
-# Author
+# Sample Output
 
-Swetha Kamishetty
+```text
+=== FINAL CANDIDATES ===
+
+=== REPORTS ===
+
+=== COMPARISON ===
+
+=== INTERVIEW QUESTIONS ===
+
+=== HIRING RECOMMENDATIONS ===
+```
+
+---
+
+# Technologies Used
+
+* Python
+* LangGraph
+* LangChain
+* OpenAI
+* ChromaDB
+* MCP (Model Context Protocol)
+* JSON-RPC 2.0
+* Watchdog
+
+---
+
+# Future Enhancements
+
+* Multi-MCP Integration
+* Database MCP Server
+* Web Search MCP Server
+* Resume Upload UI
+* Real-Time Resume Ingestion
+* Agentic Hiring Workflow
+
+---
+
+# Conclusion
+
+This project demonstrates the successful integration of MCP with a LangGraph-based Agentic Resume Matching System. The implementation replaces direct filesystem access with standardized MCP resources while preserving existing functionality and improving extensibility for future integrations.

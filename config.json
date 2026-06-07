@@ -1,0 +1,6 @@
+{
+  "resume_folder": "data/resumes",
+  "job_folder": "data/jobs",
+  "vector_db_folder": "vector_db"
+}
+

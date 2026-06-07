@@ -8,7 +8,10 @@ vectorstore = Chroma(
 )
 
 
-def rag_search_candidates(query: str, k: int = 20):
+def rag_search_candidates(
+    query: str,
+    k: int = 20
+):
 
     docs = vectorstore.similarity_search(
         query=query,
@@ -17,19 +20,30 @@ def rag_search_candidates(query: str, k: int = 20):
 
     candidates = []
 
+    seen = set()
+
     for doc in docs:
 
-        candidates.append({
-            "candidate_id": doc.metadata.get(
-                "candidate_id"
-            ),
-            "name": doc.metadata.get(
-                "name"
-            ),
-            "category": doc.metadata.get(
-                "category"
-            ),
-            "content": doc.page_content
-        })
+        candidate_id = doc.metadata.get(
+            "candidate_id"
+        )
+
+        if candidate_id in seen:
+            continue
+
+        seen.add(candidate_id)
+
+        candidates.append(
+            {
+                "candidate_id": candidate_id,
+                "name": doc.metadata.get(
+                    "name"
+                ),
+                "category": doc.metadata.get(
+                    "category"
+                ),
+                "content": doc.page_content
+            }
+        )
 
     return candidates

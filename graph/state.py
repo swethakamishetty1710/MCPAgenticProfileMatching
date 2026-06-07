@@ -3,6 +3,8 @@ from typing import TypedDict, List, Dict, Any
 
 class MatchingAgentState(TypedDict):
 
+    mcp_client: Any
+
     # User Conversation
     user_query: str
     conversation_history: List[Dict[str, str]]
